@@ -1,0 +1,8 @@
+{
+  "name": "Final Prep AI",
+  "description": "An advanced AI-powered interview preparation platform featuring Mock Interviews, Resume Optimization, and Real-time Copilot assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
